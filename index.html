@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OnOrder — شركة شحن محلية</title>
+  <meta name="description" content="خدمة توصيل محلية سريعة وآمنة داخل محافظتك. استلام في نفس اليوم وتتبع مباشر.">
+  <meta name="keywords" content="شحن, توصيل, أسيوط, دليفري, شركات شحن, OnOrder">
+  <meta property="og:title" content="OnOrder — شركة شحن محلية">
+  <meta property="og:description" content="خدمة توصيل محلية سريعة وآمنة داخل محافظتك.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-placeholder.jpg">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- اختياري: خط عربي أنيق -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- شريط إشعار أعلى الصفحة -->
+  <div class="topbar">
+    <p>التوصيل في نفس اليوم داخل <strong>أسيوط</strong> — جرّبنا اليوم!</p>
+  </div>
+
+  <!-- الهيدر -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="brand">
+        <!-- استبدل هذا بالسطر التالي بشعارك -->
+        <img src="assets/{{LOGO_SRC}}" alt="OnOrder Logo" class="logo" />
+        <span>OnOrder</span>
+      </a>
+      <nav class="desktop-nav">
+        <a href="#services">الخدمات</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#how">طريقة العمل</a>
+        <a href="#faq">الأسئلة</a>
+        <a href="#contact" class="btn btn--ghost">تواصل معنا</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" hidden>
+      <a href="#services">الخدمات</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#how">طريقة العمل</a>
+      <a href="#faq">الأسئلة</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- هيرو -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>شحن محلي <span class="hl">سريع وآمن</span> داخل محافظتك</h1>
+        <p>استلام من باب متجرك وتسليم لعملائك مع تتبع، تحصيل، ودعم فوري.</p>
+        <div class="cta">
+          <!-- غيّر رقم الهاتف وواتساب -->
+          <a class="btn" href="tel:{{PHONE_NUMBER}}">اتصل الآن</a>
+          <a class="btn btn--ghost" href="https://wa.me/{{WA_NUMBER}}" target="_blank" rel="noopener">راسلنا واتساب</a>
+        </div>
+        <ul class="hero-points">
+          <li>استلام في نفس اليوم</li>
+          <li>تتبع مباشر للحالة</li>
+          <li>تحصيل نقدي عند التسليم (COD)</li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <!-- ضع صورة هيرو هنا -->
+        <img src="assets/{{HERO_IMAGE}}" alt="توصيل سريع" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- شريط ثقة -->
+  <section class="trust">
+    <div class="container trust-grid">
+      <div class="trust-item"><strong>+5,000</strong><span>شحنة ناجحة</span></div>
+      <div class="trust-item"><strong>+250</strong><span>تاجر نشط</span></div>
+      <div class="trust-item"><strong>+20</strong><span>مندوب توصيل</span></div>
+      <div class="trust-item"><strong>95%</strong><span>تسليم في الموعد</span></div>
+    </div>
+  </section>
+
+  <!-- الخدمات -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title">خدماتنا</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>توصيل داخل المدينة</h3>
+          <p>تنفيذ واستلام وتسليم في نفس اليوم داخل نطاق المدينة.</p>
+        </article>
+        <article class="card">
+          <h3>تحصيل عند الاستلام (COD)</h3>
+          <p>نستلم المبلغ من العميل ونحوّله لحسابك أسبوعيًا.</p>
+        </article>
+        <article class="card">
+          <h3>تتبع الحالات</h3>
+          <p>لوحة تاجر لعرض حالات الشحنات: قيد الاستلام، في الطريق، تم التسليم.</p>
+        </article>
+        <article class="card">
+          <h3>خدمة المرتجعات</h3>
+          <p>استرجاع سريع مع تقرير بأسباب الرفض لتحسين المبيعات.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- الأسعار -->
+  <section id="pricing" class="section alt">
+    <div class="container">
+      <h2 class="section-title">الأسعار</h2>
+      <div class="cards price-cards">
+        <article class="card price">
+          <h3>داخل أسيوط</h3>
+          <p class="price-value">{{PRICE_CITY}} جنيه</p>
+          <ul>
+            <li>استلام نفس اليوم</li>
+            <li>وزن حتى 5 كجم</li>
+            <li>تتبع مجاني</li>
+          </ul>
+          <a href="#contact" class="btn">اطلب الآن</a>
+        </article>
+        <article class="card price best">
+          <div class="badge">الأكثر طلبًا</div>
+          <h3>المراكز القريبة</h3>
+          <p class="price-value">{{PRICE_NEAR}} جنيه</p>
+          <ul>
+            <li>تسليم خلال 24-48 ساعة</li>
+            <li>وزن حتى 5 كجم</li>
+            <li>رسوم مرتجع مخفّضة</li>
+          </ul>
+          <a href="#contact" class="btn">اطلب الآن</a>
+        </article>
+        <article class="card price">
+          <h3>شحن خارج المحافظة</h3>
+          <p class="price-value">{{PRICE_OUT}} جنيه</p>
+          <ul>
+            <li>تسليم 2-4 أيام عمل</li>
+            <li>وزن حتى 5 كجم</li>
+            <li>تتبع وإشعار SMS</li>
+          </ul>
+          <a href="#contact" class="btn">اطلب الآن</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- كيف نعمل -->
+  <section id="how" class="section">
+    <div class="container">
+      <h2 class="section-title">طريقة العمل</h2>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>تسليم الطلب</h3>
+          <p>تسجّل الشحنة وتطلب استلام من موقعك.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>الاستلام والفرز</h3>
+          <p>نستلم الشحنة ونجهزها للتوصيل.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>التسليم والتحصيل</h3>
+          <p>التسليم للعميل والتحصيل إن لزم.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- آراء العملاء (سلايدر بسيط) -->
+  <section class="section alt" id="testimonials">
+    <div class="container">
+      <h2 class="section-title">قالوا عنّا</h2>
+      <div class="slider" id="slider">
+        <div class="slide active">
+          <p>“خدمة ممتازة وسريعة. ساعدوني أزود مبيعاتي فعلاً.”</p><span>— تاجر ملابس</span>
+        </div>
+        <div class="slide">
+          <p>“التحصيل منتظم والتتبع واضح جدًا.”</p><span>— متجر إلكتروني</span>
+        </div>
+        <div class="slide">
+          <p>“أفضل شركة محلية جربتها لحد دلوقتي.”</p><span>— بائع أدوات منزلية</span>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button id="prev">‹</button>
+        <button id="next">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container">
+      <h2 class="section-title">الأسئلة الشائعة</h2>
+      <details>
+        <summary>هل يوجد حد أقصى للوزن؟</summary>
+        <p>حتى 5 كجم للخطة الأساسية، ويمكن الترتيب لأوزان أكبر باتفاق خاص.</p>
+      </details>
+      <details>
+        <summary>متى يتم التحصيل؟</summary>
+        <p>تحويل أسبوعي كل يوم {{PAYOUT_DAY}}.</p>
+      </details>
+      <details>
+        <summary>هل يوجد تتبع مباشر؟</summary>
+        <p>نعم، نوفر رابط تتبع لكل شحنة مع تحديثات الحالة.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- تواصل -->
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div>
+        <h2 class="section-title">تواصل معنا</h2>
+        <p>للاستفسار أو فتح حساب تاجر جديد.</p>
+        <ul class="contact-list">
+          <li>📞 <a href="tel:{{PHONE_NUMBER}}">{{PHONE_NUMBER}}</a></li>
+          <li>📧 <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></li>
+          <li>📍 العنوان: {{ADDRESS}}</li>
+        </ul>
+        <div class="cta">
+          <a class="btn" href="https://wa.me/{{WA_NUMBER}}" target="_blank" rel="noopener">راسلنا على واتساب</a>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="return sendQuickMessage(event)">
+        <label>الاسم
+          <input type="text" id="name" required placeholder="اسمك">
+        </label>
+        <label>رقم الهاتف
+          <input type="tel" id="phone" required placeholder="010...">
+        </label>
+        <label>رسالتك
+          <textarea id="message" rows="4" placeholder="أكتب استفسارك..."></textarea>
+        </label>
+        <button class="btn" type="submit">إرسال سريع</button>
+        <p class="form-note">النموذج يفتح محادثة واتساب تلقائيًا.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- فوتر -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="brand footer-brand">
+          <img src="assets/{{LOGO_SRC}}" alt="OnOrder Logo" class="logo" />
+          <span>OnOrder</span>
+        </a>
+        <p class="small">© <span id="year"></span> جميع الحقوق محفوظة.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="#services">الخدمات</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#faq">الأسئلة</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- زر واتساب عائم -->
+  <a class="wa-float" href="https://wa.me/{{WA_NUMBER}}" target="_blank" rel="noopener" aria-label="واتساب">💬</a>
+
+  <script src="app.js"></script>
+</body>
+</html>
